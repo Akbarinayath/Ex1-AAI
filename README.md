@@ -1,5 +1,5 @@
-<H3> Name: Deepika S </H3>
-<H3>Register No: 212223230039 </H3>
+<H3> Name: Akbar I </H3>
+<H3>Register No: 212224230014 </H3>
 <H3> Experiment 1</H3>
 
 <H1 ALIGN=CENTER> Implementation of Bayesian Networks</H1>
